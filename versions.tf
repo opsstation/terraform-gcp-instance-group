@@ -1,13 +1,15 @@
 terraform {
-  required_version = ">=0.13.0"
+  required_version = ">=1.13.3"
+
   required_providers {
     google = {
       source  = "hashicorp/google"
-      version = ">= 4.48, < 5.0"
+      version = ">= 3.50, < 7.6.0"
     }
+
     google-beta = {
       source  = "hashicorp/google-beta"
-      version = ">= 4.48, < 5.0"
+      version = ">= 4.48, < 7.12.0"
     }
   }
 }
